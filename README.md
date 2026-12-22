@@ -39,11 +39,11 @@ Model terpilih adalah **XGBoost baseline Full Text** (dipilih dari F1-Score vali
 
 ## Dataset
 
-Dataset tidak disertakan di repositori ini karena lisensinya melarang redistribusi publik.
+Dataset mentah tidak disertakan di repositori ini karena lisensinya melarang redistribusi publik. Hasil pemrosesan yang dipakai penelitian tersedia di `data/processed/` (cleaned, preprocessed, splits, dan tfidf) untuk keperluan reproduksi non-komersial; lihat [data/processed/README.md](data/processed/README.md).
 
 - Sumber: [Deteksi Berita Hoaks Indo - Dataset](https://www.kaggle.com/datasets/mochamadabdulazis/deteksi-berita-hoaks-indo-dataset) (Kaggle, Mochamad Abdul Azis)
 - Lisensi: Custom - Research and Education Only (non-komersial, tanpa redistribusi publik)
-- Cara pakai: unduh, lalu simpan sebagai `data/raw/dataset.csv`
+- Untuk menjalankan ulang dari data mentah: unduh dari Kaggle, lalu simpan sebagai `data/raw/dataset.csv`
 
 Pembaca dataset memakai delimiter titik koma (;). Pastikan file sesuai versi yang dipakai penelitian: 23.958 baris awal dengan kolom sumber, url, judul, narasi, label, dan clean_text. Setelah dibersihkan: 23.954 dokumen berlabel (12.139 Asli, 11.815 Hoaks).
 
@@ -69,8 +69,8 @@ indonesian-hoax-classification/
 │   ├── final_training.py      # latih ulang XGBoost Full Text
 │   └── final_testing.py       # evaluasi sekali pada data uji
 ├── data/
-│   ├── raw/README.md          # petunjuk unduh dataset
-│   └── processed/             # generated (tidak di-commit)
+│   ├── raw/README.md          # petunjuk unduh dataset (tidak disertakan)
+│   └── processed/             # cleaned, preprocessed, splits, tfidf
 ├── models/                    # generated .joblib (tidak di-commit)
 ├── results/
 │   ├── baseline_results.csv

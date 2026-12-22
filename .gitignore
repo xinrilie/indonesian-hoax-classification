@@ -15,11 +15,12 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Dataset (Kaggle license: research and education only, no public redistribution)
+# Raw dataset is not redistributed (download from Kaggle)
 data/raw/*
 !data/raw/README.md
-data/processed/*
-!data/processed/.gitkeep
+
+# Intermediate resume file only; cleaned/preprocessed data is tracked
+data/processed/preprocessing_checkpoint.csv
 
 # Trained models and intermediate checkpoints
 models/*
