@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dataset (Kaggle license: research and education only, no public redistribution)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained models and intermediate checkpoints
+models/*
+!models/.gitkeep
+results/tuning_checkpoints/
+
+# Logs
+*.log

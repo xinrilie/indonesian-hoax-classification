@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+   Non-Hoaks   0.997525  0.995881  0.996702      1214
+       Hoaks   0.995773  0.997460  0.996616      1181
+
+    accuracy                       0.996660      2395
+   macro avg   0.996649  0.996671  0.996659      2395
+weighted avg   0.996661  0.996660  0.996660      2395

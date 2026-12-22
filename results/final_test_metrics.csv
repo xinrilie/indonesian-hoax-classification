@@ -1,0 +1,2 @@
+model,test_samples,accuracy,precision_hoaks,recall_hoaks,f1_hoaks,macro_f1,true_negative,false_positive,false_negative,true_positive,prediction_time_seconds
+XGBoost Baseline Full Text,2395,0.9966597077244259,0.9957734573119188,0.9974597798475868,0.9966159052453468,0.9966591480060205,1209,5,3,1178,0.3958799000029103

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Perbandingan Multinomial Naive Bayes, Random Forest, dan XGBoost untuk Klasifikasi Hoaks Indonesia"
+type: software
+authors:
+  - family-names: Santoso
+    given-names: Iqbal Febryan
+  - family-names: Praditya
+    given-names: Alviando Desta
+  - family-names: Ramadani
+    given-names: Muhammad Ariel Eka
+year: 2026
+repository-code: "https://github.com/xinrilie/indonesian-hoax-classification"
+license: MIT
